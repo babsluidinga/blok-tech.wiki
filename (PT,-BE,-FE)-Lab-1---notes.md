@@ -1,4 +1,5 @@
 # Blok tech - week 1
+Aantekeningen gemaakt van de lessen uit week 1.
 ## Project Tech - lab 1
 
 ### What?
