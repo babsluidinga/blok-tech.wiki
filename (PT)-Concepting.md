@@ -54,7 +54,9 @@ Ik heb de requirements onderverdeeld volgens de MoSCoW methode (**m**ust, **s**h
   * Gespreksonderwerp kunnen vinden (W)
 
 ***
-
+## Screenflow
+![screenflow 1](https://github.com/babsluidinga/blok-tech/blob/main/assets/screenflow-1.png)
+![screenflow 2](https://github.com/babsluidinga/blok-tech/blob/main/assets/screenflow-2.png)
 
 ## Bronvermelding
 * Ted Talks. (2015, 13 februari). The mathematics of love | Hannah Fry [Video]. YouTube. https://www.youtube.com/watch?v=yFVXsjVdvmY
