@@ -11,7 +11,6 @@ W1 - [Samenvatting hoofdstuk 4, 13, 14](https://github.com/babsluidinga/blok-tec
 W1 - [Progressive enhancement](https://github.com/babsluidinga/blok-tech/wiki/(FE)-findings-week-1)
 
 W2 - [Samenvatting hoofdstuk 15, 18](https://github.com/babsluidinga/blok-tech/wiki/(FE)-Chapter-15,-18)
-
 W2 - [Codeplan](https://github.com/babsluidinga/blok-tech/wiki/(FE)-Codeplan)
 
 ### NOTES
