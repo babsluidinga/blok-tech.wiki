@@ -4,7 +4,7 @@
 
 ### BE
 * W1 - [Voortgang](https://github.com/babsluidinga/blok-tech/wiki/(BE)-Week-1)
-* W1 - [git commands](https://github.com/babsluidinga/blok-tech/wiki/(BE)-git-commands-:))
+* W1 - [git commands](https://github.com/babsluidinga/blok-tech/wiki/(BE)-git-commands-:)
 
 ### FE
 * W1 - [Hoofdstuk 4, 13, 14](https://github.com/babsluidinga/blok-tech/wiki/(FE)-chapter-4,-13,-14)
